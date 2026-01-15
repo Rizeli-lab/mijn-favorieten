@@ -25,4 +25,4 @@ Test horizontale lijn
 
 [Google link](https://www.google.com/)
 
-**Auteur:** _Enes_
+**Auteur:** _Anonymous_
